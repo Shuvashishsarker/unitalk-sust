@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: unitalk-sust
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: COOKIE_SECRET
+        generateValue: true
+      - key: EMAIL_HASH_SALT
+        generateValue: true
+      - key: ENFORCE_BD_ONLY
+        value: "false"

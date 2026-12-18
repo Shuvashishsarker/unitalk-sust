@@ -1,0 +1,118 @@
+import type { LangMode } from './types';
+
+export const COPY = {
+  bn: {
+    brand: 'UniTalk SUST',
+    tagline: 'শুধুমাত্র সাস্টের (SUST) শিক্ষার্থীদের জন্য অ্যানোনিমাস ক্যাম্পাস আড্ডা',
+    nav: {
+      home: 'হোম',
+      howItWorks: 'কীভাবে কাজ করে',
+      departments: '২৮টি ডিপার্টমেন্ট',
+      about: 'আমাদের সম্পর্কে',
+      terms: 'নিয়ম ও প্রাইভেসি',
+      login: 'সাস্ট মেইল লগইন',
+      startChat: 'আড্ডা শুরু করুন',
+    },
+    hero: {
+      badge: '১০০% অ্যানোনিমাস · শুধুমাত্র SUST · অ্যান্টি-ডেটিং',
+      titleLine1: 'ক্যাম্পাসের গল্প হোক',
+      titleLine2: 'পরিচয় গোপন রেখেই।',
+      subtitle:
+        'কোনো সাইনআপ নেই, প্রোফাইল নেই, ডেটিং স্প্যাম নেই। শুধু নিজের সাস্ট ডিপার্টমেন্ট বেছে নিন আর কিলোমিটার রোড থেকে IICT — যেকোনো সাস্টিয়ানের সাথে নিরাপদ আড্ডা শুরু করুন।',
+      onlineSuffix: 'সাস্টিয়ান অনলাইন',
+      cardTitle: 'ইনস্ট্যান্ট অ্যানোনিমাস আড্ডা শুরু করুন',
+      cardSubtitle: 'নিজের ডিপার্টমেন্ট বেছে নিন (অথবা সব সাস্ট ডিপার্টমেন্ট থেকে খুঁজুন)',
+      searchPlaceholder: 'অন্য ডিপার্টমেন্ট খুঁজুন (CEP, FET, GEE, SOC, ANP...)',
+      agreePrefix: 'আমি UniTalk SUST-এর',
+      agreeLink: 'নিয়ম, অ্যান্টি-ডেটিং নীতিমালা ও প্রাইভেসি পলিসি',
+      agreeSuffix: 'মেনে নিচ্ছি (১৮+ এবং শুধুমাত্র SUST শিক্ষার্থী)।',
+      startBtn: 'চ্যাট শুরু করুন',
+      agreePrompt: 'সিলেক্ট হয়েছে। সরাসরি ঢুকতে নিচে নিয়মকানুন কনফার্ম করুন:',
+      agreeAndStart: 'নিয়ম মেনে শুরু করুন',
+      uniMailToggle: 'সাস্ট মেইল দিয়ে ভেরিফাই / লগইন করুন (ঐচ্ছিক)',
+      uniMailHint:
+        'Saved Friends ও Add Friend আনলক করতে অফিসিয়াল @student.sust.edu বা @sust.edu মেইল ভেরিফাই করুন। ব্যক্তিগত @gmail.com ব্লকড।',
+    },
+    footer: {
+      visitsLabel: 'মোট ভিজিট',
+      madeFor: 'শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (SUST), সিলেট-এর শিক্ষার্থীদের জন্য নির্মিত · অ্যাড-ফ্রি ও লাইটওয়েট',
+    },
+    chat: {
+      finding: 'সাস্টিয়ান খোঁজা হচ্ছে...',
+      connectedWith: 'কানেক্ট হয়েছে',
+      identityHidden: 'পরিচয় ১০০% গোপন',
+      nextBtn: 'নেক্সট',
+      sendBtn: 'পাঠান',
+      inputPlaceholder: 'মেসেজ বা ইমোজি লিখুন...',
+      scopeLabel: 'ম্যাচিং স্কোপ',
+      topicsLabel: 'টপিক',
+      mute: 'মিউট',
+      unmute: 'সাউন্ড অন',
+      addFriend: 'ফ্রেন্ড অ্যাড',
+      savedFriends: 'সেভড ফ্রেন্ডস',
+      settings: 'সেটিংস',
+      revealOptions: 'রিভিল ও অপশনস',
+      reportBlock: 'রিপোর্ট ও ব্লক',
+      icebreaker: 'আইসব্রেকার',
+    },
+  },
+  en: {
+    brand: 'UniTalk SUST',
+    tagline: 'Anonymous Campus Chat Exclusively for SUST Students',
+    nav: {
+      home: 'Home',
+      howItWorks: 'How It Works',
+      departments: '28 Departments',
+      about: 'About',
+      terms: 'Rules & Privacy',
+      login: 'SUST Mail Login',
+      startChat: 'Start Adda',
+    },
+    hero: {
+      badge: '100% Anonymous · SUST Only · Strictly Anti-Dating',
+      titleLine1: 'Real SUST Campus Adda,',
+      titleLine2: 'Zero Identity Pressure.',
+      subtitle:
+        'No signup, no dating spam, no snooping. Pick your SUST department and jump into instant 1-on-1 text chats behind cute campus mascots — from Kilometre Road to IICT.',
+      onlineSuffix: 'SUSTians online',
+      cardTitle: 'Start Anonymous SUST Adda',
+      cardSubtitle: 'Pick your department chip or search across all 28 SUST departments',
+      searchPlaceholder: 'Search other SUST department (CEP, FET, GEE, SOC, ANP...)',
+      agreePrefix: 'I agree to UniTalk SUST',
+      agreeLink: 'Rules, Anti-Dating Policy & Privacy Terms',
+      agreeSuffix: '(18+ & SUST students only).',
+      startBtn: 'Start Chat',
+      agreePrompt: 'selected. Confirm Rules & Terms below to jump straight in:',
+      agreeAndStart: 'Agree Rules & Start',
+      uniMailToggle: 'Verify SUST Mail Login (Optional)',
+      uniMailHint:
+        'Verify your official @student.sust.edu or @sust.edu mail once to unlock Add Friend & Saved Friends. Personal @gmail.com is blocked.',
+    },
+    footer: {
+      visitsLabel: 'All-Time Visits',
+      madeFor: 'Built exclusively for Shahjalal University of Science & Technology (SUST), Sylhet · Ad-free & lightweight',
+    },
+    chat: {
+      finding: 'Finding SUSTian...',
+      connectedWith: 'Connected with',
+      identityHidden: 'Identity is 100% hidden',
+      nextBtn: 'Next',
+      sendBtn: 'Send',
+      inputPlaceholder: 'Type a message or emoji...',
+      scopeLabel: 'Campus scope',
+      topicsLabel: 'Topics',
+      mute: 'Mute',
+      unmute: 'Unmute',
+      addFriend: 'Add Friend',
+      savedFriends: 'Saved Friends',
+      settings: 'Settings',
+      revealOptions: 'Reveal & Chat Options',
+      reportBlock: 'Report & Block',
+      icebreaker: 'Icebreaker',
+    },
+  },
+} as const;
+
+export function getCopy(lang: LangMode) {
+  return COPY[lang];
+}
