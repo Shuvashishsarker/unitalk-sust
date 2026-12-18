@@ -325,6 +325,6 @@ wss.on('connection', (ws, req) => {
   });
 });
 
-server.listen(PORT, () => {
-  console.log(`[UniTalk SUST] Server listening on http://localhost:${PORT} (WS: /ws)`);
+server.listen(PORT, '0.0.0.0', () => {
+  console.log(`[UniTalk SUST] Server listening on http://0.0.0.0:${PORT} (WS: /ws)`);
 });
